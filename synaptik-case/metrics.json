@@ -1,0 +1,257 @@
+{
+  "reconciliation": {
+    "subscription_order_mismatch": 33,
+    "orders_paid": 69942,
+    "paid_positive": 69687,
+    "verified_paid_activation": 47483,
+    "verified_trial_activation": 22198,
+    "orders_failed": 53929,
+    "orders_pending": 12135,
+    "paid_positive_no_completed_transaction": 1,
+    "paid_no_valid_subscription": 8
+  },
+  "multi_trial": {
+    "device_rows": 2381480,
+    "empty_placeholder_rows": 1379300,
+    "verified_trial_users": 22193,
+    "trial_users_linked_to_device": 22036,
+    "devices_with_trial": 7035,
+    "devices_linked_to_multiple_trial_users": 740,
+    "trial_users_on_shared_devices": 20057,
+    "largest_trial_group": 3463,
+    "devices_with_three_or_more_trial_users": 396,
+    "distinct_adjacent_pairs_48_to_96h": 1687,
+    "distinct_pairs_with_new_account_within_24h": 89,
+    "devices_passing_strict_filter": 56,
+    "strict_devices_by_client_type": {
+      "mobile": 56
+    },
+    "strict_devices_with_two_to_five_trial_users": 2,
+    "strict_pairs_on_those_devices": 2
+  },
+  "conversion": {
+    "all__trial_observed": 12437,
+    "all__no_prior_trial_evidence": 6845,
+    "jul_sep__trial_observed": 4222,
+    "jul_sep__no_prior_trial_evidence": 4634,
+    "free_connection_before_purchase__no_prior_trial_evidence": 1258,
+    "all__marker_only": 1,
+    "negative_registration_to_paid": 3176,
+    "free_connection_before_purchase__trial_observed": 1362,
+    "free_connection_before_trial_then_purchase": 832
+  },
+  "timing": {
+    "days_first_free_to_paid__no_prior_trial_evidence": {
+      "n": 1258,
+      "p25": 1.493,
+      "p50": 9.65,
+      "p75": 69.29,
+      "p90": 152.343
+    },
+    "days_first_free_to_paid__trial_observed": {
+      "n": 1362,
+      "p25": 2.989,
+      "p50": 7.744,
+      "p75": 46.895,
+      "p90": 124.527
+    },
+    "days_last_free_to_paid__no_prior_trial_evidence": {
+      "n": 1258,
+      "p25": 0.13,
+      "p50": 0.685,
+      "p75": 4.682,
+      "p90": 33.551
+    },
+    "days_last_free_to_paid__trial_observed": {
+      "n": 1362,
+      "p25": 1.584,
+      "p50": 2.901,
+      "p75": 4.189,
+      "p90": 18.232
+    },
+    "days_registration_to_paid__no_prior_trial_evidence": {
+      "n": 1483,
+      "p25": 1.477,
+      "p50": 9.992,
+      "p75": 77.729,
+      "p90": 210.931
+    },
+    "days_registration_to_paid__trial_observed": {
+      "n": 4197,
+      "p25": 2.877,
+      "p50": 2.878,
+      "p75": 4.607,
+      "p90": 46.473
+    },
+    "days_verified_trial_to_paid": {
+      "n": 4222,
+      "p25": 3.0,
+      "p50": 3.0,
+      "p75": 3.001,
+      "p90": 4.094
+    }
+  },
+  "cohort": {
+    "jul_aug_client_accounts": 88856,
+    "observed_free_connection_in_window": 63445,
+    "mature_accounts": 59648,
+    "mature_accounts_without_previous_purchase": 59233,
+    "paid_within_30d": 919,
+    "trial_within_30d": 451,
+    "already_paid_at_first_free_connection": 415
+  },
+  "connections": {
+    "user_connection_logs_02_26.csv": {
+      "first_day": "2026-02-01",
+      "last_day": "2026-02-28",
+      "rows": 1317322,
+      "blank_subscription": 1288742,
+      "joined_subscription": 28580
+    },
+    "user_connection_logs_03_04_26.csv": {
+      "first_day": "2026-03-01",
+      "last_day": "2026-04-30",
+      "rows": 1506150,
+      "joined_subscription": 273581,
+      "blank_subscription": 1232569
+    },
+    "user_connection_logs_05_26.csv": {
+      "first_day": "2026-05-01",
+      "last_day": "2026-05-31",
+      "rows": 997914,
+      "joined_subscription": 278010,
+      "blank_subscription": 719904
+    },
+    "user_connection_logs_06_26.csv": {
+      "first_day": "2026-06-01",
+      "last_day": "2026-06-30",
+      "rows": 2425983,
+      "joined_subscription": 389887,
+      "blank_subscription": 2036096
+    },
+    "user_connection_logs_07_26.csv": {
+      "first_day": "2026-07-01",
+      "last_day": "2026-07-31",
+      "rows": 3295038,
+      "blank_subscription": 2886646,
+      "joined_subscription": 408392
+    },
+    "user_connection_logs_08_26.csv": {
+      "first_day": "2026-08-01",
+      "last_day": "2026-08-31",
+      "rows": 5248691,
+      "blank_subscription": 4764048,
+      "joined_subscription": 484643
+    },
+    "user_connection_logs_09_26.csv": {
+      "first_day": "2026-09-01",
+      "last_day": "2026-09-29",
+      "rows": 7959312,
+      "blank_subscription": 7155339,
+      "joined_subscription": 803935,
+      "missing_subscription": 38
+    }
+  },
+  "free_ad_proxy": {
+    "august_ad_rows": 1273251,
+    "sample_users": 4103,
+    "sample_free_connection_days": 15683,
+    "sample_days_with_ads": 3039,
+    "sample_ad_rows_on_free_connection_days": 15052,
+    "sample_days_with_5plus_ads": 881,
+    "sample_days_with_10plus_ads": 385,
+    "ad_views_on_matching_days": {
+      "n": 3039,
+      "p25": 1,
+      "p50": 2,
+      "p75": 5,
+      "p90": 11
+    }
+  },
+  "checkout": [
+    {
+      "provider": "1",
+      "pre_payment": "f",
+      "status": "failed",
+      "orders": 36
+    },
+    {
+      "provider": "1",
+      "pre_payment": "f",
+      "status": "paid",
+      "orders": 14
+    },
+    {
+      "provider": "1",
+      "pre_payment": "f",
+      "status": "pending",
+      "orders": 356
+    },
+    {
+      "provider": "1",
+      "pre_payment": "t",
+      "status": "failed",
+      "orders": 6
+    },
+    {
+      "provider": "1",
+      "pre_payment": "t",
+      "status": "paid",
+      "orders": 7
+    },
+    {
+      "provider": "2",
+      "pre_payment": "f",
+      "status": "failed",
+      "orders": 12472
+    },
+    {
+      "provider": "2",
+      "pre_payment": "f",
+      "status": "paid",
+      "orders": 11385
+    },
+    {
+      "provider": "2",
+      "pre_payment": "f",
+      "status": "pending",
+      "orders": 101
+    },
+    {
+      "provider": "2",
+      "pre_payment": "t",
+      "status": "failed",
+      "orders": 3926
+    },
+    {
+      "provider": "2",
+      "pre_payment": "t",
+      "status": "paid",
+      "orders": 8924
+    },
+    {
+      "provider": "2",
+      "pre_payment": "t",
+      "status": "pending",
+      "orders": 56
+    },
+    {
+      "provider": "3",
+      "pre_payment": "f",
+      "status": "paid",
+      "orders": 11
+    },
+    {
+      "provider": "3",
+      "pre_payment": "f",
+      "status": "pending",
+      "orders": 104
+    },
+    {
+      "provider": "3",
+      "pre_payment": "t",
+      "status": "pending",
+      "orders": 3
+    }
+  ]
+}
