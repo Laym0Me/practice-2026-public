@@ -1,0 +1,358 @@
+{
+  "database": {
+    "activity_before_first_purchase": {
+      "elapsed_hours_from_first_proxy": {
+        "median": 251.22065,
+        "n": 1970,
+        "p25": 44.0082,
+        "p75": 1288.2004,
+        "p90": 2990.849
+      },
+      "elapsed_hours_from_first_proxy_before_trial": {
+        "median": 403.0163,
+        "n": 2425,
+        "p25": 152.4938,
+        "p75": 1096.9391,
+        "p90": 2246.4335
+      },
+      "eligible_buyers": 6846,
+      "eligible_buyers_with_trial_before_purchase": 12436,
+      "eligible_purchases_on_observed_days": 6604,
+      "observed_log_days": 241
+    },
+    "advertising_audit": {
+      "counts": {
+        "prefix_sample_rows": 100000,
+        "rows": 7552651
+      },
+      "distinct_days": 274,
+      "first_day": "2025-11-29",
+      "last_day": "2026-09-29"
+    },
+    "orders_audit": {
+      "accounts_with_paid_trial_order": 22193,
+      "first_nontrial_buyers_before_join": 19284,
+      "orders": 136006,
+      "paid_nonpositive": 255,
+      "paid_positive": 69687,
+      "paid_status": 69942,
+      "paid_with_success_status_transaction": 69686,
+      "transactions": 124863,
+      "unique_orders": 136006
+    },
+    "purchase_paths": {
+      "buyers": 19284,
+      "buyers_with_valid_registration": 19282,
+      "registration_audit": {
+        "prior_trial_known_only_from_user_field": 1,
+        "purchase_before_registration": 2,
+        "purchase_over_24h_before_registration": 2
+      },
+      "trial_relationship": {
+        "no_trial_record": 6701,
+        "same_timestamp": 0,
+        "trial_after_first_purchase": 145,
+        "trial_before_purchase": 12438
+      },
+      "valid_registration_to_purchase_days": {
+        "no_trial_record": {
+          "median": 0.0045,
+          "n": 6701,
+          "p25": 0.0014,
+          "p75": 3.1154,
+          "p90": 55.6566
+        },
+        "same_timestamp": {
+          "n": 0
+        },
+        "trial_after_first_purchase": {
+          "median": 0.0157,
+          "n": 145,
+          "p25": 0.0023,
+          "p75": 9.8107,
+          "p90": 54.8882
+        },
+        "trial_before_purchase": {
+          "median": 3.0826,
+          "n": 12436,
+          "p25": 3.0019,
+          "p75": 15.1382,
+          "p90": 72.919
+        }
+      }
+    },
+    "repeat_trial_candidates": {
+      "blank_or_placeholder_device_identifier": 1379325,
+      "device_rows": 2381480,
+      "device_user_missing": 265971,
+      "distinct_identifiers": 66334,
+      "identifiers_with_trial_and_over_five_accounts": 596,
+      "identifiers_with_two_trials_and_at_most_five_accounts": 285,
+      "later_trial_accounts_within_30d": 131,
+      "later_trial_accounts_within_7d": 75,
+      "later_trial_within_30d_and_plausible_ordered_registrations": 113,
+      "trial_accounts": 22193,
+      "trial_accounts_with_usable_identifier": 22035,
+      "usable_identifier_rows": 736184
+    },
+    "settings": {
+      "registration_offset_hours": 3
+    },
+    "subscriptions_audit": {
+      "created_within_5m_of_order_update": 69670,
+      "paid_order_same_user": 69683,
+      "paid_order_user_mismatch": 28,
+      "rows": 69968
+    },
+    "traffic_availability": {
+      "explicit_traffic_fields": [],
+      "schema_count": 35,
+      "sub_limit_export_present": false
+    },
+    "users_audit": {
+      "paid_before_registration_if_no_offset": 4412,
+      "paid_user_absent": 0,
+      "trial_evidence_before_registration": 2,
+      "trial_field_and_order": 22192,
+      "trial_field_before_normalized_registration_or_missing": 1,
+      "trial_field_before_registration_if_no_offset": 13907,
+      "trial_field_within_5m_of_first_paid_trial_order": 22191,
+      "trial_order_user_absent": 0,
+      "users": 1844880,
+      "users_with_trial_field": 22197
+    },
+    "vpn_file_audit": {
+      "user_connection_logs_02_26.csv": {
+        "counts": {
+          "no_subscription_id": 1288742,
+          "prefix_sample_rows": 100000,
+          "rows": 1317322,
+          "subscription_matches_user": 28580
+        },
+        "distinct_days": 28,
+        "first_day": "2026-02-01",
+        "last_day": "2026-02-28"
+      },
+      "user_connection_logs_03_04_26.csv": {
+        "counts": {
+          "no_subscription_id": 1232569,
+          "prefix_sample_rows": 100000,
+          "rows": 1506150,
+          "subscription_matches_user": 273581
+        },
+        "distinct_days": 61,
+        "first_day": "2026-03-01",
+        "last_day": "2026-04-30"
+      },
+      "user_connection_logs_05_26.csv": {
+        "counts": {
+          "no_subscription_id": 719904,
+          "prefix_sample_rows": 100000,
+          "rows": 997914,
+          "subscription_matches_user": 278010
+        },
+        "distinct_days": 31,
+        "first_day": "2026-05-01",
+        "last_day": "2026-05-31"
+      },
+      "user_connection_logs_06_26.csv": {
+        "counts": {
+          "no_subscription_id": 2036096,
+          "prefix_sample_rows": 100000,
+          "rows": 2425983,
+          "subscription_matches_user": 389887
+        },
+        "distinct_days": 30,
+        "first_day": "2026-06-01",
+        "last_day": "2026-06-30"
+      },
+      "user_connection_logs_07_26.csv": {
+        "counts": {
+          "no_subscription_id": 2886646,
+          "prefix_sample_rows": 100000,
+          "rows": 3295038,
+          "subscription_matches_user": 408392
+        },
+        "distinct_days": 31,
+        "first_day": "2026-07-01",
+        "last_day": "2026-07-31"
+      },
+      "user_connection_logs_08_26.csv": {
+        "counts": {
+          "no_subscription_id": 4764048,
+          "prefix_sample_rows": 100000,
+          "rows": 5248691,
+          "subscription_matches_user": 484643
+        },
+        "distinct_days": 31,
+        "first_day": "2026-08-01",
+        "last_day": "2026-08-31"
+      },
+      "user_connection_logs_09_26.csv": {
+        "counts": {
+          "no_subscription_id": 7155339,
+          "prefix_sample_rows": 100000,
+          "rows": 7959312,
+          "subscription_matches_user": 803935,
+          "subscription_missing": 38,
+          "user_missing": 920
+        },
+        "distinct_days": 29,
+        "first_day": "2026-09-01",
+        "last_day": "2026-09-29"
+      }
+    }
+  },
+  "incidents": {
+    "archive": {
+      "above_size_limit": 5,
+      "archive_directories": 788,
+      "archive_members": 1714,
+      "bundles_opened": 48,
+      "bundles_with_readable_text": 48,
+      "duplicate_outer_zip_names": 0,
+      "nested_zip_members": 926,
+      "outer_other_files": 0,
+      "possible_duplicate_text_across_bundles": 1,
+      "possible_duplicate_text_members_skipped": 1,
+      "readable_text_members": 2424,
+      "selected": 48
+    },
+    "bundles_with_timing_counts": {
+      "connect_marker__dns_error_120s_after": 4,
+      "connect_marker__dns_error_120s_before": 4,
+      "connect_marker__dns_error_120s_eligible": 8,
+      "connect_marker__dns_error_30s_after": 2,
+      "connect_marker__dns_error_30s_before": 4,
+      "connect_marker__dns_error_30s_eligible": 10,
+      "connect_marker__transport_error_120s_after": 2,
+      "connect_marker__transport_error_120s_before": 1,
+      "connect_marker__transport_error_120s_eligible": 8,
+      "connect_marker__transport_error_30s_after": 2,
+      "connect_marker__transport_error_30s_before": 1,
+      "connect_marker__transport_error_30s_eligible": 10,
+      "dns_error__connected_marker_120s_after": 22,
+      "dns_error__connected_marker_120s_before": 23,
+      "dns_error__connected_marker_120s_eligible": 29,
+      "dns_error__connected_marker_30s_after": 23,
+      "dns_error__connected_marker_30s_before": 18,
+      "dns_error__connected_marker_30s_eligible": 30,
+      "dns_error__transport_error_120s_after": 9,
+      "dns_error__transport_error_120s_before": 11,
+      "dns_error__transport_error_120s_eligible": 29,
+      "dns_error__transport_error_30s_after": 9,
+      "dns_error__transport_error_30s_before": 10,
+      "dns_error__transport_error_30s_eligible": 30
+    },
+    "distinct_bundles_with_signal": {
+      "connect_marker": 15,
+      "connected_marker": 48,
+      "dns_error": 35,
+      "paired_byte_fields": 6,
+      "quota_text": 9,
+      "transport_error": 40
+    },
+    "episode_counts": {
+      "connect_marker__dns_error_120s_after": 13,
+      "connect_marker__dns_error_120s_before": 97,
+      "connect_marker__dns_error_120s_eligible": 628,
+      "connect_marker__dns_error_120s_same_time": 0,
+      "connect_marker__dns_error_30s_after": 4,
+      "connect_marker__dns_error_30s_before": 37,
+      "connect_marker__dns_error_30s_eligible": 954,
+      "connect_marker__dns_error_30s_same_time": 0,
+      "connect_marker__transport_error_120s_after": 3,
+      "connect_marker__transport_error_120s_before": 3,
+      "connect_marker__transport_error_120s_eligible": 628,
+      "connect_marker__transport_error_120s_same_time": 0,
+      "connect_marker__transport_error_30s_after": 3,
+      "connect_marker__transport_error_30s_before": 2,
+      "connect_marker__transport_error_30s_eligible": 954,
+      "connect_marker__transport_error_30s_same_time": 0,
+      "connect_marker_episodes": 1329,
+      "connected_marker_episodes": 7523,
+      "dns_error__connected_marker_120s_after": 473,
+      "dns_error__connected_marker_120s_before": 294,
+      "dns_error__connected_marker_120s_eligible": 8223,
+      "dns_error__connected_marker_120s_same_time": 0,
+      "dns_error__connected_marker_30s_after": 118,
+      "dns_error__connected_marker_30s_before": 139,
+      "dns_error__connected_marker_30s_eligible": 8542,
+      "dns_error__connected_marker_30s_same_time": 0,
+      "dns_error__transport_error_120s_after": 1152,
+      "dns_error__transport_error_120s_before": 1011,
+      "dns_error__transport_error_120s_eligible": 8223,
+      "dns_error__transport_error_120s_same_time": 0,
+      "dns_error__transport_error_30s_after": 599,
+      "dns_error__transport_error_30s_before": 431,
+      "dns_error__transport_error_30s_eligible": 8542,
+      "dns_error__transport_error_30s_same_time": 0,
+      "dns_error_episodes": 8862,
+      "quota_text_episodes": 354,
+      "transport_error_episodes": 5111
+    },
+    "line_counts": {
+      "connect_marker": 1494,
+      "connected_marker": 32147,
+      "dns_error": 352847,
+      "lines": 15719241,
+      "lines_with_used_and_limit_bytes": 21,
+      "quota_text": 365,
+      "recognized_lines_without_full_timestamp": 44269,
+      "transport_error": 158514
+    },
+    "max_timing_count_in_one_bundle": {
+      "connect_marker__dns_error_120s_after": 6,
+      "connect_marker__dns_error_120s_before": 85,
+      "connect_marker__dns_error_120s_eligible": 264,
+      "connect_marker__dns_error_30s_after": 2,
+      "connect_marker__dns_error_30s_before": 31,
+      "connect_marker__dns_error_30s_eligible": 388,
+      "connect_marker__transport_error_120s_after": 2,
+      "connect_marker__transport_error_120s_before": 3,
+      "connect_marker__transport_error_120s_eligible": 264,
+      "connect_marker__transport_error_30s_after": 2,
+      "connect_marker__transport_error_30s_before": 2,
+      "connect_marker__transport_error_30s_eligible": 388,
+      "dns_error__connected_marker_120s_after": 159,
+      "dns_error__connected_marker_120s_before": 48,
+      "dns_error__connected_marker_120s_eligible": 2344,
+      "dns_error__connected_marker_30s_after": 29,
+      "dns_error__connected_marker_30s_before": 30,
+      "dns_error__connected_marker_30s_eligible": 2416,
+      "dns_error__transport_error_120s_after": 702,
+      "dns_error__transport_error_120s_before": 628,
+      "dns_error__transport_error_120s_eligible": 2344,
+      "dns_error__transport_error_30s_after": 355,
+      "dns_error__transport_error_30s_before": 291,
+      "dns_error__transport_error_30s_eligible": 2416
+    },
+    "numeric_counter_keys": {
+      "limitbytes": 21,
+      "usedbytes": 21
+    },
+    "settings": {
+      "episode_gap_seconds": 30,
+      "max_bundle_mib": 64,
+      "per_stratum": 12
+    },
+    "size_strata": [
+      {
+        "eligible": 230,
+        "selected": 12
+      },
+      {
+        "eligible": 230,
+        "selected": 12
+      },
+      {
+        "eligible": 230,
+        "selected": 12
+      },
+      {
+        "eligible": 231,
+        "selected": 12
+      }
+    ]
+  }
+}
